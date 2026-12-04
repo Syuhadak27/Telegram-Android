@@ -1,5 +1,17 @@
 # TubeGram Changelog
 
+## 13.4.4 (7404)
+
+### Added
+- Integrated official Telegram Android up to **13.4.3 (7403)**: latest protocol and
+  MTProto changes, media3 1.11.1, WebRTC/calls, security and compatibility fixes.
+- New app icon applied to all visible launcher icons (every density, adaptive
+  bitmap, round/legacy variants and standalone build).
+
+### Preserved
+- TubeGram branding, `com.syd.tubegram` application id, Liquid Glass UI,
+  Nekogram-style features, GitHub release updater and all other custom behavior.
+
 ## 13.2.6 (7307)
 
 ### Added

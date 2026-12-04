@@ -1,5 +1,14 @@
 # TubeGram Changelog
 
+## 13.4.6 (7406)
+
+### Changed
+- Refreshed every app icon from the root `icon.png`: launcher icons (all densities,
+  adaptive/foreground/round variants, alternate premium icons and standalone build),
+  the drawer icon and the full launcher artwork.
+- Notification small icon now also uses the current root `icon.png` artwork
+  (mdpi/hdpi/xhdpi/xxhdpi).
+
 ## 13.4.5 (7405)
 
 ### Fixed

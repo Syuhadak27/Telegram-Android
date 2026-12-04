@@ -1,5 +1,11 @@
 # TubeGram Changelog
 
+## 13.4.5 (7405)
+
+### Fixed
+- Notification small icon now uses the new TubeGram icon silhouette instead of
+  the old Telegram plane (all densities).
+
 ## 13.4.4 (7404)
 
 ### Added

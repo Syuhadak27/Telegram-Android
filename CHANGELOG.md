@@ -1,5 +1,22 @@
 # TubeGram Changelog
 
+## 13.4.7 (7422)
+
+### Added
+- Integrated official Telegram Android up to **13.4.6 (7421)**: latest protocol and
+  MTProto changes, tgnet scheme test refactor, twidget/nova-safe and Rust bundle
+  updates, WebRTC and security fixes.
+
+### Preserved
+- TubeGram branding, `com.syd.tubegram` application id, icons, Liquid Glass UI,
+  Nekogram-style features, profile ID, GitHub release updater and all other
+  custom behavior.
+- Note: upstream removed the standalone "Blur in chat" toggle from Chat Settings
+  (blur is now controlled via Lite Mode); the Liquid Glass toggle is unaffected.
+
+### Changed
+- Bumped version to 13.4.7 (7422), based on official 13.4.6 (7421).
+
 ## 13.4.6 (7406)
 
 ### Changed
